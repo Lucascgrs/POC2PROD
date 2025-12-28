@@ -1,0 +1,18 @@
+venvpoc2prod/
+__pycache__/
+.git/
+.idea/
+*.pyc
+results/
+model_finetuned_bert/
+.ipynb_checkpoints/
+stackoverflow_posts.csv
+*.bin
+*.pt
+*.pth
+*.safetensors
+live_training_log.json
+
+# Data
+*.csv
+clean_repo.py
